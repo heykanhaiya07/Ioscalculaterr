@@ -21,7 +21,7 @@ jobs:
 
       - name: Set up Android SDK
         uses: android-actions/setup-android@v3
-        - name: Accept Android SDK licenses' 'run: yes | $ANDROID\_HOME/ cmdline-tools/latest/bin/sdkmanager |--licenses\' 
+        - name: Accept Android SDK licenses' 'run: yes | $ANDROID\_HOME/ cmdline-tools/latest/bin/sdkmanager |--licenses\'platforms;android-34`  
       - name: Create Android project structure
         run: |
           mkdir -p app/src/main/assets
